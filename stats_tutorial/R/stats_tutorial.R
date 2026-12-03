@@ -22,6 +22,8 @@ median(df_qry_width$qry_width)
 
 #what does a larger mean than median indicate about the data?
 
+hist(df_qry_width$qry_width)
+
 sd(df_qry_width$qry_width)
 var(df_qry_width$qry_width)
 
